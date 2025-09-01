@@ -1,0 +1,76 @@
+@charset "UTF-8"; /* Serve para carregar simbolos e acentos */
+/*seletor simples */
+html {
+    background-color: lightblue;
+    
+}
+
+/* Seletor simples com duas propriedades */
+body {
+    background-color: white;
+    font-size: 100%;
+}
+
+/* seletor agrupado */
+
+header, nav, article, aside , footer {
+    background-color: orange;
+    margin: 20px;
+}
+
+p {
+    font-size: 1.1em;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+}
+
+/* Pseudo Seletor */
+
+p:hover {
+
+    background-color: blueviolet;
+    font-size: 1.1em;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Estilos do Nav */
+/* Seletor encadeado, ou seja a propriedade que é aplicada no ultimo elemento,
+neste caso o LI dentro de um UL */
+
+ul li {
+    display: inline;
+}
+
+ul li a {
+    /*topo , direito, base , esquerdo */
+    padding: 0px 10px 0px 10px ;
+}
+
+a {
+    text-decoration: underline;
+}
+
+nav a:hover {
+    background-color: aqua;
+    color: red;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+footer  a:hover {
+    background-color: white;
+}
+
+ul li:first-child {
+    font-size: 2em;
+}
+
+
+
+
+
+
+
